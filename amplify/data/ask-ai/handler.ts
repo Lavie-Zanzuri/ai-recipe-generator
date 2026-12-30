@@ -12,7 +12,7 @@ export const handler: Schema["askBedrock"]["functionHandler"] = async (event) =>
     },
     body: JSON.stringify({
       model: "gpt-6-luna",
-      input: `Suggest a recipe idea using these ingredients: ${ingredients}.`,
+      input: `Suggest a recipe idea using these ingredients: ${ingredients}. Reply in plain text without Markdown. Include a title, an ingredient list and numbered steps.`,
     }),
   });
 
